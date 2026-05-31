@@ -1,0 +1,3228 @@
+@font-face {
+  font-family: mono;
+  src: url(./Roboto_Mono/static/RobotoMono-Regular.ttf);
+}
+
+@font-face {
+  font-family: monosemi;
+  src: url(./Roboto_Mono/static/RobotoMono-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: reckless;
+  src: url(./RecklessCondensedS-TRIAL-Regular.otf);
+}
+
+@font-face {
+  font-family: mdsemi;
+  src: url(./midnight-sans-rd-12-semibold-trial.otf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#page1 {
+  height: 95vh;
+  width: 100%;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/files/AlpineBerry.webp?v=1774284236&width=2700.0");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 4vh 4vh;
+}
+
+nav {
+  height: 10vh;
+  width: 100%;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-radius: 20px;
+}
+
+#navleft ul {
+  display: flex;
+  align-items: center;
+  gap: 4vw;
+  font-size: 20px;
+}
+
+#navleft ul li {
+  list-style: none;
+}
+
+#navleft ul li a {
+  text-decoration: none;
+  color: #000;
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+}
+
+#navleft ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: #000;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+#navleft ul li a:hover::after {
+  transform: scaleX(1);
+}
+
+#menuicon {
+  display: none;
+  opacity: 0;
+}
+
+#navright {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+#navright ul {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-family: monosemi;
+}
+
+#navright ul li {
+  list-style: none;
+}
+
+#navright ul li a {
+  text-decoration: none;
+  color: #000;
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+}
+#navright ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: #000;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+#navright ul li a:hover::after {
+  transform: scaleX(1);
+}
+
+#navcenter img {
+  height: 60px;
+  width: 100px;
+}
+
+svg {
+  height: 30px;
+  transition: all 0.3s ease;
+}
+
+svg:hover {
+  height: 25px;
+}
+
+#herotext {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: fit-content;
+  width: 100%;
+}
+
+#herotext h1 {
+  font-family: reckless;
+  font-weight: 100;
+  font-size: 3vw;
+  width: 23vw;
+  color: #fff;
+}
+
+#herotext p {
+  font-family: "Figtree";
+  font-weight: 500;
+  font-size: 1.1vw;
+  width: 33vw;
+  color: #ffffffbc;
+}
+
+.btn {
+  font-family: "Figtree";
+  font-weight: 500;
+  font-size: 1.3vw;
+  padding: 1vw 4vw;
+  border-radius: 50px;
+  background-color: #2a2857;
+  color: #fff;
+  width: fit-content;
+  border: none;
+}
+
+#page2 {
+  height: 50vh;
+  width: 100%;
+  background-color: #fbf9eb;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#page2 h1 {
+  font-family: reckless;
+  font-weight: 100;
+  font-size: 4vw;
+  width: 54vw;
+}
+
+#great {
+  font-style: italic;
+}
+
+#page3 {
+  min-height: 125vh;
+  width: 100%;
+  background-color: #fbf9eb;
+  padding: 0 4vh;
+  overflow-y: hidden;
+  border-bottom: 2px solid #000;
+}
+
+#heading {
+  height: 10vh;
+  width: 100%;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4vw;
+  margin-top: 10px;
+}
+
+.heading h1 {
+  background-color: #daaeea;
+  color: #000000c5;
+  font-size: 3.7vw;
+  font-family: mdsemi;
+  font-weight: 700;
+  display: inline-block;
+  transform: rotate(-3deg);
+  padding: 3px 7px;
+  border-radius: 10px;
+  letter-spacing: -2px;
+  border: 1px solid #000;
+  line-height: 1;
+  z-index: 99999;
+}
+
+#card {
+  height: 85vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.card {
+  height: 55vh;
+  width: 350px;
+  border-radius: 15px;
+  flex-shrink: 0;
+  position: relative;
+  border: 1px solid #000;
+  overflow: hidden;
+}
+
+.card img {
+  height: 90%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: all 0.3s ease;
+}
+
+.card img:hover {
+  scale: 1.1;
+}
+.card .top {
+  height: 30px;
+  width: 100%;
+  position: absolute;
+  top: 3%;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 8px;
+}
+
+.top h4 {
+  text-transform: uppercase;
+  padding: 3px 8px;
+  background-color: #fff;
+  border-radius: 10px;
+  border: 1px solid #000000d8;
+  font-family: mdsemi;
+  font-size: 20px;
+  line-height: -1;
+}
+
+.tright {
+  font-family: "Figtree";
+}
+
+.bottom {
+  position: absolute;
+  bottom: 3%;
+  right: 3%;
+  text-align: center;
+  font-family: "Figtree";
+  background-color: #fff;
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 1px solid #000000cf;
+  color: #000000d0;
+  transition: all 0.3s ease;
+}
+
+.bottom:hover {
+  background-color: #2a2857e4;
+  color: #fff;
+}
+
+#card1 {
+  background-color: #c1ee91;
+}
+
+#card2 {
+  background-color: #ffd884;
+}
+
+#card3 {
+  background-color: #b0e8c1;
+}
+
+#card4 {
+  background-color: #c1e4f8;
+}
+
+#card5 {
+  background-color: #c0e571;
+}
+
+#card6 {
+  background-color: #ffcb96;
+}
+
+#card7 {
+  background-color: #ffd1b8;
+}
+
+#card8 {
+  background-color: #cce3ff;
+}
+
+.dets {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+}
+
+.dets span {
+  color: #00000081;
+}
+
+.fullcard {
+  font-family: reckless;
+  display: flex;
+  flex-direction: column;
+  gap: 3vh;
+  height: 100%;
+}
+
+.fullcard .dets h4 {
+  font-weight: 100;
+  font-size: 1.8vw;
+}
+
+.fullcard .dets p {
+  font-family: "Figtree";
+  font-size: 1vw;
+  color: gray;
+}
+
+.button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.button .btn:hover {
+  color: #000;
+  background-color: transparent;
+  border: 1px solid #000;
+}
+
+#page4 {
+  height: 130vh;
+  width: 100%;
+  background-color: #fbf9eb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#discovercontent {
+  height: 60vh;
+  width: 70vw;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+#discover h1 {
+  background-color: #ff7f31;
+  text-transform: uppercase;
+  font-size: 4vw;
+  letter-spacing: -2px;
+}
+
+#discovercontent > h1 {
+  font-size: 4vw;
+  font-family: reckless;
+  font-weight: 100;
+}
+
+.moment {
+  font-style: italic;
+  font-weight: 100;
+}
+
+#discovercontent #search {
+  height: 85px;
+  width: 35%;
+  border-radius: 10px;
+  background-color: transparent;
+  border: 1px solid #000000e5;
+  padding: 5px 30px;
+  transition: all 0.5s ease;
+}
+
+#discovercontent #search:hover {
+  width: 90%;
+}
+
+#search::placeholder {
+  color: #999;
+  font-size: 30px;
+  font-family: reckless;
+}
+
+#tags {
+  width: 70vw;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#tags p {
+  font-size: 0.9vw;
+  font-family: "Figtree";
+  text-transform: uppercase;
+}
+
+#keywords {
+  width: 100%;
+}
+
+#keywords span {
+  font-family: reckless;
+  font-weight: 100;
+  font-size: 2vw;
+  background-color: #daeaff;
+  padding: 5px 20px;
+  line-height: 1.7;
+  border-radius: 10px;
+  border: 1px solid #000;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+#keywords span:hover {
+  background-color: #a2c9fc;
+}
+
+#page5 {
+  min-height: 200vh;
+  width: 100%;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/files/adam-vradenburg-_gu7E90QChU-unsplash_1_1.webp?v=1771592855&width=1600");
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidesvg {
+  height: 170px;
+  width: 170px;
+  position: absolute;
+  right: 10%;
+  top: -2%;
+}
+
+.pg5heading {
+  height: 50vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pg5heading h1 {
+  background-color: #a2c9fc;
+  font-family: mdsemi;
+  text-transform: uppercase;
+}
+
+.pg5herotext {
+  height: 60vh;
+  font-size: 12vw;
+  width: 50vw;
+  color: #fff;
+  font-family: mdsemi;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.paradiv {
+  height: 70vh;
+  width: 83.5%;
+  font-family: reckless;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.pg5p {
+  text-align: center;
+  font-size: 3.5vw;
+  color: #fff;
+  line-height: 1.3;
+}
+
+.svgdiv {
+  height: 45vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3vw;
+}
+
+.svgdiv img {
+  height: 100px;
+  width: 100px;
+}
+
+.btndiv {
+  height: 20vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pg5btn {
+  color: #000;
+  background-color: #fff;
+  padding: 1vw 4vw;
+  border: 1px solid #000;
+  border-radius: 50px;
+  font-size: 1.3vw;
+  transition: all 0.3s ease;
+}
+
+.pg5btn:hover {
+  color: #fff;
+  background-color: #2a2857;
+}
+
+#page6 {
+  height: 130vh;
+  width: 100%;
+  background-color: #fbf9eb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3vw;
+  padding: 0 2vw;
+}
+
+#review {
+  height: 40vh;
+  width: 75%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2vw;
+}
+
+#review > h1 {
+  font-family: reckless;
+  font-weight: 100;
+  font-size: 4vw;
+  width: 70%;
+}
+
+.everywhere {
+  font-style: italic;
+}
+
+#reviewh h1 {
+  text-transform: uppercase;
+  font-size: 4.3vw;
+  background-color: #73bc25;
+}
+
+.pg6cards {
+  height: 59vh;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1vw;
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+
+.pg6card {
+  height: 100%;
+  width: 279px;
+  border: 1px solid #000;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  padding-top: 30px;
+  flex-shrink: 0;
+  overflow-x: auto;
+  position: relative;
+}
+
+.pg6card:nth-child(1) {
+  background-color: #f5af8a;
+}
+
+.pg6card:nth-child(2) {
+  background-color: #abdf74;
+}
+
+.pg6card:nth-child(3) {
+  background-color: #ffd265;
+}
+
+.pg6card:nth-child(4) {
+  background-color: #ade674;
+}
+
+.pg6card:nth-child(5) {
+  background-color: #d9c2e1;
+}
+
+.pg6card .b2 {
+  background-color: #73bc25;
+}
+
+.pg6card .b3 {
+  background-color: #ffb500;
+}
+
+.pg6card .b4 {
+  background-color: #8bc045;
+}
+
+.pg6card .b5 {
+  background-color: #c790db;
+}
+
+.pg6card h1 {
+  font-family: reckless;
+  font-weight: 100;
+  width: 90%;
+  text-align: center;
+  font-size: 2.5vw;
+}
+
+.pg6card .long {
+  font-size: 1.6vw;
+  line-height: 1.3;
+  width: 80%;
+}
+
+.pg6card p {
+  font-family: "Figtree";
+  font-size: 1vw;
+  color: rgba(128, 128, 128, 0.539);
+}
+
+.pg6bottom {
+  height: 20%;
+  width: 95%;
+  background-color: #ea6d44;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px;
+  border-radius: 10px;
+  border: 1px solid #000;
+}
+
+.pg6bottom img {
+  height: 100%;
+  width: 30%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pg6bottom h2 {
+  font-family: "Roboto Mono";
+  font-size: 1vw;
+  width: 38%;
+  height: 100%;
+  font-weight: 400;
+  line-height: 1.2;
+  border-left: 1px solid #000;
+  padding-left: 5px;
+  display: flex;
+  align-items: center;
+  color: #000;
+  text-transform: uppercase;
+}
+
+.pg6bottom .bbtn {
+  height: 70%;
+  width: 30%;
+  border-radius: 40px;
+  font-size: 1.3vw;
+  border: 1px solid #000;
+}
+
+#page7 {
+  height: 80vh;
+  width: 100%;
+  background-color: #a2c9fc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pg7left {
+  height: 100%;
+  width: 50%;
+  background-color: rebeccapurple;
+  overflow: hidden;
+}
+
+.pg7left img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  scale: 1.1;
+}
+
+.pg7right {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #2a2857;
+}
+
+.pg7right .pg7rtext {
+  height: 65%;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 2vw;
+}
+
+.pg7right .pg7h {
+  font-size: 5.4vw;
+  width: 90%;
+  font-family: reckless;
+  font-weight: 100;
+  color: #fff;
+}
+
+.pg7right .pg7rtext .pg7p {
+  font-size: 1.4vw;
+  width: 70%;
+  font-family: "Figtree";
+  color: #fff;
+}
+
+.pg7right .pg7rtext .pg7btn {
+  width: 30%;
+  padding: 1vw 3vw;
+  border-radius: 30px;
+  border: none;
+  font-size: 1.1vw;
+  transition: all 0.3s ease;
+}
+
+.pg7right .pg7rtext .pg7btn:hover {
+  background-color: transparent;
+  border: 1px solid #000;
+  color: #fff;
+}
+
+#page8 {
+  height: 140vh;
+  width: 100%;
+  background-color: #9f6429;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.pg8text {
+  height: 60vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+}
+
+.pg8text .pg8latte h1 {
+  background-color: #ffcb96;
+  text-transform: uppercase;
+}
+
+.pg8text > h1 {
+  font-family: mdsemi;
+  text-transform: uppercase;
+  font-size: 5vw;
+  color: #fff;
+}
+
+.pg8text > p {
+  font-size: 1vw;
+  text-transform: uppercase;
+  font-family: "Roboto Mono";
+  font-weight: 500;
+  color: #fff;
+}
+
+.pg8inner {
+  height: 70vh;
+  width: 95%;
+  background-color: #ffcb96;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pg8ileft {
+  height: 100%;
+  width: 50%;
+  position: relative;
+}
+
+.pg8ileft img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  top: -12%;
+  right: 0;
+}
+
+.pg8inner .pg8iright {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.pg8inner .pg8iright .pg8irtext {
+  height: 87%;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2vw;
+}
+
+.pg8inner .pg8iright .pg8irtext .nice h1 {
+  text-transform: uppercase;
+  background-color: #f09f54;
+}
+
+.pg8inner .pg8iright .pg8irtext > h1 {
+  font-size: 5vw;
+  width: 47%;
+  font-family: reckless;
+  font-weight: 100;
+  line-height: 0.9;
+}
+
+.pg8inner .pg8iright .pg8irtext p {
+  font-size: 1.2vw;
+  width: 65%;
+  font-family: "Figtree";
+}
+
+.pg8inner .pg8iright .pg8irtext .pg8irbtn {
+  font-size: 1.2vw;
+  padding: 0.8vw 3vw;
+  border-radius: 30px;
+  border: 1px solid #000;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.pg8inner .pg8iright .pg8irtext .pg8irbtn:hover {
+  background-color: #2a2857;
+  color: #fff;
+}
+
+#page9 {
+  height: 145vh;
+  width: 100%;
+  background-color: #fbf9eb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 0 1vw;
+}
+
+.pg9text {
+  height: 55vh;
+  width: 65%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2vw;
+}
+
+.journal h1 {
+  text-transform: uppercase;
+  background-color: #ffb500;
+}
+
+.pg9text > h1 {
+  font-family: reckless;
+  font-weight: 100;
+  font-size: 3.8vw;
+  width: 100%;
+}
+
+.pg9text .curosity {
+  font-style: italic;
+}
+
+.pg9cards {
+  height: 55vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 1vw;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.pg9card {
+  height: 100%;
+  width: 330px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #000000db;
+}
+
+.pg9card #img {
+  transition: all 0.3s ease;
+}
+
+.card1 #img {
+  height: 80%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/articles/enjoy_9b280eb3-acdd-47d2-ba91-0d2f259d3d66.svg?v=1774545568&width=240");
+  background-color: #2a2857;
+}
+
+.card2 #img {
+  height: 80%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/articles/Two_Leaves_May_25_Shoot-36_16x9_6008ffcb-7380-43d9-b1f6-b1f542f934b0.jpg?v=1773683613&width=600");
+}
+
+.card3 #img {
+  height: 80%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/articles/Two_Leaves_May_25_Shoot-24_SQ.jpg?v=1775656199&width=750.0");
+}
+
+.card4 #img {
+  height: 80%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/articles/chef_s_matcha_mix_9ae88222-5d88-415f-a90d-4cd0e47af7d8.svg?v=1775654273&width=750.0");
+  background-color: #2a2857;
+}
+
+.card5 #img {
+  height: 80%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/articles/easy_to_prepare_cold_d444ce3d-bb29-4de5-83ae-4aef3582392b.svg?v=1775655934&width=750.0");
+  background-color: #2a2857;
+}
+
+.card6 #img {
+  height: 80%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/articles/ceremonial-matcha-tea-organic_1cf6ef8d-b56a-483f-8d58-29f7667bd97a.svg?v=1773688403&width=750.0");
+  background-color: #2a2857;
+}
+
+.pg9cb {
+  height: 20%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Roboto Mono";
+  text-transform: uppercase;
+  background-color: #c0dbff;
+}
+
+.pg9cb h2 {
+  font-weight: 400;
+  font-size: 1vw;
+}
+
+.pg9card #img:hover {
+  scale: 1.1;
+}
+
+.pg9btn {
+  font-size: 1.3vw;
+  padding: 0.7vw 4vw;
+  border-radius: 40px;
+  background-color: #2a2857;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.pg9btn:hover {
+  color: #000;
+  border: 1px solid #000;
+  background-color: #fff;
+}
+
+.mobilebrk {
+  display: none;
+}
+
+#page10 {
+  height: 110vh;
+  width: 100%;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/files/1440.webp?v=1771593223&width=900.0");
+  background-position: center;
+  background-size: cover;
+  padding: 2vw 2vw;
+  display: flex;
+  align-items: center;
+}
+
+.pg10imgmob {
+  width: 100%;
+  height: 50%;
+  display: none;
+}
+
+.pg10imgmob img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pg10about {
+  height: 95%;
+  width: 30%;
+  background-color: #f26412;
+  border-radius: 10px;
+  border: 1px solid #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pg10abtop {
+  height: 45%;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.pg10abtop h1 {
+  font-family: reckless;
+  font-size: 3.5vw;
+  width: 70%;
+  color: #fff;
+  font-weight: 100;
+}
+
+.pg10abbottom {
+  height: 30%;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 3vw;
+}
+
+.pg10abbottom p {
+  font-size: 1.3vw;
+  font-family: "Figtree";
+  color: #fff;
+}
+
+.pg10btn {
+  width: 60%;
+  padding: 1vw 3vw;
+  border-radius: 40px;
+  border: 1px solid #000;
+  font-size: 1.2vw;
+  font-family: "Figtree";
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.pg10btn:hover {
+  background-color: #2a2857;
+  color: #fff;
+}
+
+.aboutbrk {
+  display: none;
+}
+
+#page11 {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #c0dbff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.footertop {
+  height: 50vh;
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.3vw;
+}
+
+.footertop h2 {
+  font-size: 2.7vw;
+  font-family: mdsemi;
+  text-transform: uppercase;
+}
+
+.footertop p {
+  font-size: 2vw;
+  font-family: reckless;
+  width: 54%;
+}
+
+.footertop .textarea {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footertop .textarea .txtl {
+  width: 51%;
+  display: flex;
+  justify-content: space-between;
+  gap: 1vw;
+}
+
+.footertop .textarea .txtr {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+}
+
+.footertop .textarea .txtr i {
+  font-size: 2vw;
+  padding: 5px 5px;
+  border: 1px solid #000;
+  border-radius: 50%;
+  color: #201c1a;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.footertop .textarea .txtr i:hover {
+  background-color: #fff;
+}
+
+.footertop .textarea .txtl input {
+  width: 79%;
+  height: 8vh;
+  border: 1px solid #000;
+  border-radius: 5px;
+  padding: 1vw 2vw;
+}
+
+.footertop .textarea .txtl input::placeholder {
+  font-family: "Figtree";
+  font-size: 1.2vw;
+}
+
+.footertop .textarea .txtl button {
+  font-size: 1.4vw;
+  font-family: "Figtree";
+  padding: 0.4vw 3vw;
+  border-radius: 30px;
+  border: 1px solid #000;
+  background-color: #2a2857;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.footertop .textarea .txtl button:hover {
+  background-color: #ffb500;
+  color: #000;
+}
+
+.footercenter {
+  height: 100vh;
+  width: 97%;
+  background-color: #2a2857;
+  border-radius: 20px;
+  padding: 2vw 3vw;
+}
+
+.ftctop {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.ftctop .ftcdiv {
+  height: 100%;
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5vw;
+}
+
+.ftcdiv .ftcdivh {
+  font-family: reckless;
+  font-weight: 100;
+  color: #fff;
+}
+
+.ftcdiv ul {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6vw;
+  list-style: none;
+}
+
+.ftcdiv ul li a {
+  text-decoration: none;
+  color: #abacb4;
+  font-family: "Figtree";
+  display: inline-block;
+  position: relative;
+}
+
+.ftcdiv ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: #fff;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+.ftcdiv ul li a:hover::after {
+  transform: scaleX(1);
+}
+
+.ftcbt {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.ftcbt .ftcdiv {
+  height: 100%;
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.5vw;
+}
+
+.ftcdiv .ftcdivh {
+  font-family: reckless;
+  font-weight: 100;
+  color: #fff;
+}
+
+#page11 .footerbtm {
+  height: 60vh;
+  width: 100%;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/files/footer-extended_1.png?v=1771834074");
+  background-position: center bottom;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.footerbtm img {
+  height: 200px;
+  width: 200px;
+  position: absolute;
+  top: 20%;
+  left: 42%;
+}
+
+/* ============= Media Queries =============== */
+
+/* ============= 1024 px =============== */
+
+@media (max-width: 1024px) {
+  #page1 {
+    padding: 4vh 4vh;
+  }
+
+  #herotext #btn {
+    width: 100%;
+    padding: 1.5vw 0;
+    font-size: 3vw;
+  }
+
+  #herotext {
+    text-align: center;
+  }
+
+  #herotext h1 {
+    margin: 0 auto;
+  }
+
+  #herotext p {
+    margin: 0 auto;
+  }
+
+  #navleft ul {
+    gap: 2vw;
+  }
+
+  #navleft ul li a {
+    font-size: 1.5vw;
+  }
+
+  #navright ul li a {
+    font-size: 1.2vw;
+  }
+
+  #navright svg {
+    height: 2.3vw;
+  }
+
+  #navcenter img {
+    height: 60px;
+    width: 80px;
+  }
+
+  #page2 h1 {
+    width: 36vw;
+  }
+
+  #heading {
+    justify-content: flex-start;
+  }
+
+  #page2 {
+    height: 40vh;
+  }
+
+  .fullcard .dets h4 {
+    font-size: 3vw;
+  }
+
+  .dets span {
+    font-size: 2vw;
+  }
+
+  #page3 #card {
+    height: 80vh;
+  }
+
+  .button .btn {
+    font-size: 2.8vw;
+    padding: 2vw 3vw;
+  }
+
+  #discover h1 {
+    font-size: 6vw;
+  }
+
+  #discovercontent > h1 {
+    font-size: 5.6vw;
+  }
+
+  #discovercontent #search {
+    width: 45%;
+  }
+  #discovercontent {
+    width: 90vw;
+  }
+
+  #tags {
+    width: 90vw;
+  }
+
+  #tags p {
+    font-size: 1.3vw;
+  }
+
+  #keywords {
+    width: 100%;
+  }
+
+  #keywords span {
+    font-size: 3.2vw;
+    padding: 5px 20px;
+  }
+
+  .pg5heading {
+    height: 30vh;
+  }
+
+  .pg5herotext {
+    height: 60vh;
+    font-size: 17vw;
+    line-height: 1;
+  }
+
+  .paradiv {
+    height: 60vh;
+    width: 85%;
+  }
+
+  .pg5p {
+    font-size: 5.5vw;
+  }
+
+  .svgdiv {
+    height: 30vh;
+    gap: 8vw;
+  }
+
+  .svgdiv img {
+    height: 100px;
+    width: 100px;
+  }
+
+  .btndiv {
+    height: 20vh;
+  }
+
+  .pg5btn {
+    padding: 1.3vw 5vw;
+    font-size: 2vw;
+  }
+
+  #page6 {
+    height: 120vh;
+  }
+
+  #review {
+    height: 30vh;
+    width: 100%;
+  }
+
+  #reviewh h1 {
+    font-size: 6vw;
+  }
+
+  #review > h1 {
+    width: 70%;
+    font-size: 5vw;
+  }
+
+  .pg6cards {
+    height: 50vh;
+    overflow-x: auto;
+  }
+
+  .pg6cards .pg6card {
+    height: 100%;
+    width: 280px;
+  }
+
+  .pg6card h1 {
+    font-size: 3vw;
+  }
+
+  .pg6card p {
+    font-size: 1.3vw;
+  }
+
+  .pg6card .long {
+    font-size: 2.3vw;
+  }
+
+  .pg6bottom h2 {
+    font-size: 1.5vw;
+    width: 38%;
+  }
+
+  #page7 {
+    height: 60vh;
+  }
+
+  .pg7left {
+    height: 100%;
+    width: 50%;
+  }
+
+  .pg7right {
+    height: 100%;
+    width: 50%;
+  }
+
+  .pg7right .pg7rtext {
+    height: 95%;
+    width: 80%;
+    gap: 3vw;
+  }
+
+  .pg7right .pg7rtext .pg7h {
+    font-size: 8.7vw;
+  }
+
+  .pg7right .pg7rtext .pg7p {
+    font-size: 2.2vw;
+    width: 96%;
+  }
+
+  .pg7right .pg7rtext .pg7btn {
+    font-size: 2.2vw;
+    width: 50%;
+    padding: 1vw 2vw;
+  }
+
+  #page8 {
+    height: 115vh;
+    width: 100%;
+    background-color: #9f6429;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+  }
+
+  .pg8text {
+    height: 55vh;
+    width: 100%;
+  }
+
+  .pg8text .pg8latte h1 {
+    font-size: 6vw;
+  }
+
+  .pg8text > h1 {
+    font-size: 8vw;
+  }
+
+  .pg8text > p {
+    font-size: 2vw;
+  }
+
+  .pg8inner {
+    height: 58vh;
+  }
+
+  .pg8ileft {
+    height: 100%;
+    width: 50%;
+  }
+
+  .pg8ileft img {
+    object-position: right;
+  }
+
+  .pg8inner .pg8iright {
+    height: 100%;
+    width: 50%;
+  }
+
+  .pg8inner .pg8iright .pg8irtext {
+    height: 100%;
+    width: 80%;
+    gap: 3vw;
+  }
+
+  .pg8inner .pg8iright .pg8irtext .nice h1 {
+    font-size: 6vw;
+  }
+
+  .pg8inner .pg8iright .pg8irtext > h1 {
+    font-size: 7vw;
+    width: 65%;
+  }
+
+  .pg8inner .pg8iright .pg8irtext p {
+    font-size: 1.8vw;
+    width: 85%;
+  }
+
+  .pg8inner .pg8iright .pg8irtext .pg8irbtn {
+    font-size: 1.7vw;
+    padding: 1.5vw 5vw;
+  }
+
+  #page9 {
+    height: 125vh;
+    width: 100%;
+    padding: 0 3vw;
+  }
+
+  .pg9text {
+    height: 30vh;
+    width: 100%;
+    gap: 3vw;
+  }
+
+  .journal h1 {
+    font-size: 5vw;
+  }
+
+  .pg9text > h1 {
+    font-size: 5.7vw;
+    width: 100%;
+  }
+
+  .pg9cb h2 {
+    font-size: 1.6vw;
+  }
+
+  .pg9btn {
+    font-size: 1.8vw;
+    padding: 1.4vw 4vw;
+  }
+
+  #page10 {
+    height: 90vh;
+    width: 100%;
+    padding: 4vw;
+  }
+
+  .pg10about {
+    height: 95%;
+    width: 45%;
+  }
+
+  .pg10abtop {
+    height: 45%;
+    width: 90%;
+  }
+
+  .pg10abtop h1 {
+    font-size: 5.5vw;
+    width: 60%;
+  }
+
+  .pg10abbottom {
+    height: 30%;
+    width: 80%;
+    gap: 3vw;
+  }
+
+  .pg10abbottom p {
+    font-size: 2vw;
+  }
+
+  .pg10btn {
+    width: 50%;
+    padding: 1.5vw 3vw;
+    font-size: 1.7vw;
+  }
+
+  .pg10btn:hover {
+    background-color: #2a2857;
+    color: #fff;
+  }
+
+  #page11 {
+    min-height: 100vh;
+    width: 100%;
+    padding: 0 2vw;
+  }
+
+  .footertop {
+    height: 60vh;
+    width: 100%;
+    gap: 2.3vw;
+  }
+
+  .footertop h2 {
+    font-size: 4vw;
+    font-weight: 100;
+  }
+
+  .footertop p {
+    font-size: 3.3vw;
+  }
+
+  .footertop .textarea .txtl {
+    width: 51%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2vw;
+  }
+
+  .footertop .textarea .txtr i {
+    font-size: 3.5vw;
+  }
+
+  .footertop .textarea .txtl button {
+    font-size: 2vw;
+    width: 30%;
+    padding: 1.5vw 3vw;
+  }
+
+  .footercenter {
+    height: 100vh;
+    width: 97%;
+    background-color: #2a2857;
+    border-radius: 20px;
+    padding: 2vw 3vw;
+  }
+
+  .ftctop {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+
+  .ftctop .ftcdiv {
+    height: 100%;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5vw;
+  }
+
+  .ftcdiv .ftcdivh {
+    font-family: reckless;
+    font-weight: 100;
+    color: #fff;
+  }
+
+  .ftcdiv ul {
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6vw;
+    list-style: none;
+  }
+
+  .ftcdiv ul li a {
+    text-decoration: none;
+    color: #abacb4;
+    font-family: "Figtree";
+    display: inline-block;
+    position: relative;
+  }
+
+  .ftcdiv ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background: #fff;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+  }
+  .ftcdiv ul li a:hover::after {
+    transform: scaleX(1);
+  }
+
+  .ftcbt {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .ftcbt .ftcdiv {
+    height: 100%;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1.5vw;
+  }
+
+  .ftcdiv .ftcdivh {
+    font-family: reckless;
+    font-weight: 100;
+    color: #fff;
+  }
+}
+
+/* ============= 770 px for tablets  =============== */
+
+@media (max-width: 770px) {
+  #page1 {
+    background-image: url("https://www.twoleavestea.com/cdn/shop/files/AlpineBerry_mobile.webp?v=1774284087&width=720");
+    background-position: center;
+    background-size: cover;
+  }
+
+  #herotext h1 {
+    font-size: 5vw;
+    width: 100%;
+    font-weight: 100;
+  }
+
+  #herotext p {
+    font-size: 2.2vw;
+    width: 100%;
+    color: #fff;
+  }
+
+  nav #navright ul {
+    display: none;
+  }
+
+  nav #navleft ul {
+    display: none;
+  }
+
+  #menuicon {
+    display: block;
+    opacity: 1;
+    color: #555;
+    font-size: 20px;
+  }
+
+  .card {
+    width: 300px;
+  }
+
+  .fullcard .dets h4 {
+    font-size: 3vw;
+  }
+
+  .fullcard .dets p {
+    font-size: 2vw;
+  }
+
+  .button .btn {
+    font-size: 2.6vw;
+    padding: 2vw 3vw;
+  }
+
+  #discovercontent {
+    width: 90vw;
+  }
+
+  #discover h1 {
+    font-size: 6vw;
+  }
+
+  #discovercontent > h1 {
+    font-size: 4.2vw;
+  }
+
+  #discovercontent #search {
+    width: 100%;
+    height: 80px;
+  }
+
+  #discovercontent #search:hover {
+    width: 100%;
+  }
+
+  #discovercontent {
+    height: 50vh;
+  }
+
+  #tags {
+    width: 93vw;
+  }
+
+  #keywords {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  #keywords span {
+    font-size: 4vw;
+    padding: 5px 20px;
+  }
+
+  #tags p {
+    font-size: 1.6vw;
+  }
+
+  #page5 > img {
+    right: 3%;
+    top: -2%;
+  }
+
+  .pg5heading {
+    height: 40vh;
+  }
+
+  .pg5heading h1 {
+    font-size: 6vw;
+  }
+
+  .pg5herotext {
+    height: 40vh;
+    font-size: 12vw;
+    width: 90vw;
+  }
+
+  .paradiv {
+    height: 45vh;
+    width: 50%;
+  }
+
+  .pg5p {
+    font-size: 3.5vw;
+  }
+
+  .svgdiv {
+    height: 45vh;
+    gap: 8vw;
+  }
+
+  .svgdiv img {
+    height: 100px;
+    width: 100px;
+  }
+
+  .btndiv {
+    height: 25vh;
+    width: 98%;
+  }
+
+  .pg5btn {
+    padding: 1.3vw 0;
+    font-size: 3vw;
+    width: 100%;
+  }
+
+  #page6 {
+    height: 100vh;
+  }
+
+  #review {
+    height: 15vh;
+    width: 100%;
+  }
+
+  #review > h1 {
+    display: none;
+  }
+
+  .pg6cards {
+    height: 70vh;
+    overflow-x: auto;
+  }
+
+  .pg6cards .pg6card {
+    height: 100%;
+    width: 320px;
+  }
+
+  .pg6card h1 {
+    font-size: 5vw;
+  }
+
+  .pg6card p {
+    font-size: 2vw;
+  }
+
+  .pg6card .long {
+    font-size: 3.5vw;
+  }
+
+  .pg6bottom {
+    width: 85%;
+  }
+
+  .pg6bottom h2 {
+    font-size: 2vw;
+    width: 38%;
+  }
+
+  .pg6bottom .bbtn {
+    font-size: 2vw;
+  }
+
+  #page7 {
+    height: 120vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pg7left {
+    height: 70%;
+    width: 100%;
+  }
+
+  .pg7right {
+    height: 50%;
+    width: 100%;
+  }
+
+  .pg7right .pg7rtext {
+    height: 95%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5vw;
+    text-align: center;
+  }
+
+  .pg7right .pg7rtext .pg7h {
+    font-size: 6.5vw;
+    width: 60%;
+  }
+
+  .pg7right .pg7rtext .pg7p {
+    font-size: 2.5vw;
+    width: 96%;
+  }
+
+  .pg7right .pg7rtext .pg7btn {
+    font-size: 2.2vw;
+    width: 50%;
+    padding: 1.7vw 2vw;
+  }
+
+  #page8 {
+    height: 230vh;
+    width: 100%;
+  }
+
+  #page8 .sidesvg {
+    height: 120px;
+    width: 120px;
+  }
+
+  .pg8text {
+    min-height: 70vh;
+    width: 100%;
+    text-align: center;
+    gap: 3vw;
+  }
+
+  .pg8text .pg8latte h1 {
+    font-size: 6vw;
+  }
+
+  .pg8text > h1 {
+    font-size: 8.5vw;
+    width: 52%;
+    line-height: 0.9;
+  }
+
+  .pg8inner {
+    height: 150vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .pg8ileft {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+  }
+
+  .pg8ileft img {
+    top: -6%;
+    right: 7%;
+    object-fit: cover;
+  }
+
+  .pg8inner .pg8iright {
+    height: 60vh;
+    width: 100%;
+  }
+
+  .pg8inner .pg8iright .pg8irtext {
+    height: 100%;
+    width: 100%;
+    gap: 3vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pg8inner .pg8iright .pg8irtext > h1 {
+    font-size: 7.5vw;
+    width: 29%;
+    text-align: center;
+  }
+
+  .pg8inner .pg8iright .pg8irtext p {
+    font-size: 2.3vw;
+    width: 89%;
+    text-align: center;
+  }
+
+  .pg8inner .pg8iright .pg8irtext .pg8irbtn {
+    font-size: 2.5vw;
+    padding: 1.5vw 8vw;
+  }
+
+  .journal h1 {
+    font-size: 6vw;
+  }
+
+  .pg9text > h1 {
+    font-size: 3.7vw;
+    width: 70%;
+  }
+
+  .pg9card {
+    width: 280px;
+  }
+
+  .pg9cb h2 {
+    font-size: 2vw;
+  }
+
+  .pg9btn {
+    font-size: 2.5vw;
+    padding: 1.4vw 6vw;
+  }
+
+  #page10 {
+    height: 150vh;
+    width: 100%;
+    padding: 0;
+    background-image: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pg10imgmob {
+    display: block;
+    height: 90vh;
+  }
+
+  .pg10about {
+    height: 60vh;
+    width: 100%;
+    border-radius: 0;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pg10abtop {
+    height: 55%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pg10abtop h1 {
+    font-size: 7vw;
+    width: 54%;
+    text-align: center;
+  }
+
+  .aboutbrk {
+    display: block;
+  }
+
+  .pg10abbottom {
+    height: 30%;
+    width: 100%;
+    gap: 3vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pg10abbottom p {
+    font-size: 2.7vw;
+    color: #ffffff8f;
+  }
+
+  .pg10btn {
+    width: 90%;
+    padding: 2vw 3vw;
+    font-size: 2vw;
+  }
+
+  .pg10btn:hover {
+    background-color: #2a2857;
+    color: #fff;
+  }
+
+  #page11 {
+    min-height: 100vh;
+    width: 100%;
+  }
+
+  .footertop {
+    height: 55vh;
+    width: 100%;
+    gap: 2.5vw;
+  }
+
+  .footertop h2 {
+    font-size: 4vw;
+    font-weight: 100;
+  }
+
+  .footertop p {
+    font-size: 3.5vw;
+    width: 100%;
+  }
+
+  .footertop .textarea {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3vw;
+  }
+
+  .footertop .textarea .txtl {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2vw;
+  }
+
+  .footertop .textarea .txtl input {
+    width: 100%;
+    height: 10vh;
+    border-radius: 10px;
+  }
+
+  .footertop .textarea .txtl input::placeholder {
+    font-size: 2vw;
+    color: #999;
+  }
+
+  .footertop .textarea .txtl button {
+    font-size: 2.3vw;
+    width: 100%;
+    padding: 1.9vw 3vw;
+  }
+
+  .footerbtm img {
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    top: 30%;
+    left: 40%;
+  }
+
+  .footerbtm {
+    background-size: cover;
+    background-position: center;
+  }
+}
+
+/* ============= 430 px for Large Mobiles =============== */
+
+@media (max-width: 430px) {
+  #herotext h1 {
+    font-size: 12vw;
+    width: 100%;
+    font-weight: 100;
+  }
+
+  #herotext p {
+    font-size: 3.7vw;
+    width: 100%;
+    color: #fff;
+  }
+
+  #navright svg {
+    height: 6vw;
+  }
+
+  #page2 h1 {
+    font-size: 8vw;
+    width: 70vw;
+  }
+
+  #heading h1 {
+    font-size: 7vw;
+  }
+
+  .fullcard .dets h4 {
+    font-size: 5vw;
+  }
+
+  .fullcard .dets span {
+    font-size: 3vw;
+  }
+
+  .fullcard .dets p {
+    font-size: 3vw;
+  }
+
+  .card {
+    width: 300px;
+  }
+
+  .button .btn {
+    font-size: 4.3vw;
+    padding: 4vw 6vw;
+  }
+
+  #discover h1 {
+    font-size: 10vw;
+  }
+
+  #discovercontent > h1 {
+    font-size: 7.5vw;
+  }
+
+  #page4 {
+    height: 170vh;
+  }
+
+  #discovercontent {
+    height: 50vh;
+  }
+
+  #tags {
+    width: 92vw;
+  }
+
+  #keywords {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  #keywords span {
+    font-size: 7vw;
+    padding: 5px 20px;
+  }
+
+  #tags p {
+    font-size: 3vw;
+  }
+
+  #page5 {
+    height: 100vh;
+  }
+
+  #page5 > img {
+    right: 3%;
+    top: 0%;
+    height: 120px;
+    width: 120px;
+  }
+
+  .pg5heading {
+    height: 30vh;
+  }
+
+  .pg5heading h1 {
+    font-size: 8vw;
+  }
+
+  .pg5herotext {
+    height: 50vh;
+    font-size: 17vw;
+    width: 50vw;
+  }
+
+  .paradiv {
+    height: 50vh;
+    width: 70%;
+  }
+
+  .pg5p {
+    font-size: 5vw;
+  }
+
+  .svgdiv {
+    height: 50vh;
+    gap: 8vw;
+  }
+
+  .svgdiv img {
+    height: 100px;
+    width: 100px;
+  }
+
+  .btndiv {
+    height: 20vh;
+    width: 98%;
+  }
+
+  .pg5btn {
+    padding: 4.5vw 0;
+    font-size: 6vw;
+    width: 100%;
+  }
+
+  #page6 {
+    height: 100vh;
+    padding: 0 4vw;
+  }
+
+  #review {
+    height: 15vh;
+    width: 100%;
+  }
+
+  #reviewh h1 {
+    font-size: 9vw;
+  }
+
+  .pg6card h1 {
+    font-size: 9vw;
+    width: 90%;
+  }
+
+  .pg6card p {
+    font-size: 3.5vw;
+  }
+
+  .pg6card .long {
+    font-size: 6vw;
+  }
+
+  .pg6bottom {
+    width: 85%;
+    height: 15vh;
+  }
+
+  .pg6bottom h2 {
+    font-size: 3.5vw;
+    width: 35%;
+  }
+
+  .pg6bottom .bbtn {
+    font-size: 3.5vw;
+    padding: 0 0;
+    width: 30%;
+    height: 7vh;
+  }
+
+  #page7 {
+    height: 110vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pg7left {
+    height: 60%;
+    width: 100%;
+  }
+
+  .pg7right {
+    height: 50%;
+    width: 100%;
+  }
+
+  .pg7right .pg7rtext {
+    height: 95%;
+    width: 80%;
+    gap: 8vw;
+  }
+
+  .pg7right .pg7rtext .pg7h {
+    font-size: 10vw;
+    width: 95%;
+  }
+
+  .pg7right .pg7rtext .pg7p {
+    font-size: 4.7vw;
+    width: 97%;
+  }
+
+  .pg7right .pg7rtext .pg7btn {
+    font-size: 4.5vw;
+    width: 80%;
+    padding: 3vw 2vw;
+  }
+
+  #page8 {
+    height: 180vh;
+  }
+
+  #page8 .sidesvg {
+    height: 100px;
+    width: 100px;
+    right: 3%;
+  }
+
+  .pg8text {
+    min-height: 60vh;
+    width: 100%;
+    text-align: center;
+    gap: 5vw;
+  }
+
+  .pg8text .pg8latte h1 {
+    font-size: 12vw;
+  }
+
+  .pg8text > h1 {
+    font-size: 14vw;
+    width: 80%;
+  }
+
+  .pg8text p {
+    font-size: 3vw;
+  }
+
+  .pg8inner {
+    height: 110vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .pg8ileft {
+    height: 55%;
+    width: 100%;
+    position: relative;
+  }
+
+  .pg8ileft img {
+    top: -6%;
+    right: 0;
+    object-position: right;
+  }
+
+  .pg8inner .pg8iright {
+    height: 50%;
+  }
+
+  .pg8inner .pg8iright .pg8irtext {
+    gap: 5vw;
+  }
+
+  .pg8inner .pg8iright .pg8irtext .nice h1 {
+    font-size: 9vw;
+  }
+
+  .pg8inner .pg8iright .pg8irtext > h1 {
+    font-size: 11vw;
+    width: 43.7%;
+    text-align: center;
+  }
+
+  .pg8inner .pg8iright .pg8irtext p {
+    font-size: 4.3vw;
+    width: 75%;
+    text-align: center;
+  }
+
+  .pg8inner .pg8iright .pg8irtext .pg8irbtn {
+    font-size: 4vw;
+    padding: 3vw 15vw;
+  }
+
+  .journal h1 {
+    font-size: 10vw;
+  }
+
+  .pg9text > h1 {
+    font-size: 7vw;
+    width: 100%;
+  }
+
+  .mobilebrk {
+    display: block;
+  }
+
+  .pg9card {
+    width: 280px;
+    margin: 0 2vw;
+  }
+
+  .pg9cb h2 {
+    font-size: 3vw;
+  }
+
+  .pg9btn {
+    font-size: 4vw;
+    padding: 3vw 7vw;
+  }
+
+  #page10 {
+    height: 130vh;
+    width: 100%;
+  }
+
+  .pg10imgmob {
+    height: 70vh;
+    overflow: hidden;
+    display: block;
+  }
+
+  .pg10imgmob img {
+    object-position: calc(50% - 140px) center;
+    scale: 1.2;
+  }
+
+  .pg10about {
+    height: 60vh;
+    width: 100%;
+  }
+
+  .pg10abtop {
+    height: 55%;
+    width: 100%;
+  }
+
+  .pg10abtop h1 {
+    font-size: 11vw;
+    width: 90%;
+  }
+
+  .aboutbrk {
+    display: block;
+  }
+
+  .pg10abbottom {
+    height: 30%;
+    width: 100%;
+    gap: 5vw;
+  }
+
+  .pg10abbottom p {
+    font-size: 4.7vw;
+    text-align: center;
+    width: 70%;
+  }
+
+  .pg10btn {
+    width: 70%;
+    padding: 4vw 3vw;
+    font-size: 3.3vw;
+  }
+
+  #page11 {
+    min-height: 100vh;
+    width: 100%;
+  }
+
+  .footertop {
+    height: 75vh;
+    width: 100%;
+    gap: 5vw;
+  }
+
+  .footertop h2 {
+    font-size: 8vw;
+    font-weight: 100;
+  }
+
+  .footertop p {
+    font-size: 7vw;
+    width: 100%;
+    color: #555;
+  }
+
+  .footertop .textarea {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5vw;
+  }
+
+  .footertop .textarea .txtl {
+    width: 100%;
+    gap: 4vw;
+  }
+
+  .footertop .textarea .txtl input {
+    width: 100%;
+    height: 8vh;
+    border-radius: 10px;
+  }
+
+  .footertop .textarea .txtl input::placeholder {
+    font-size: 4vw;
+    color: #999;
+  }
+
+  .footertop .textarea .txtl button {
+    font-size: 4vw;
+    width: 100%;
+    padding: 1.9vw 3vw;
+  }
+
+  .footertop .textarea .txtr i {
+    font-size: 6vw;
+  }
+
+  .footercenter .ftctop .ftcdiv ul {
+    display: none;
+  }
+
+  .footercenter {
+    display: none;
+  }
+
+  .footerbtm img {
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    top: 0%;
+    left: 33%;
+  }
+
+  .footerbtm {
+    height: 20vh;
+    background-size: cover;
+    background-position: center;
+  }
+}
+
+/* ============= 325 px for Small Mobiles =============== */
+
+@media (max-width: 325px) {
+  #herotext h1 {
+    font-size: 15vw;
+    width: 100%;
+    font-weight: 100;
+  }
+
+  #herotext p {
+    font-size: 5vw;
+    width: 100%;
+    color: #fff;
+  }
+
+  #navright svg {
+    height: 6vw;
+  }
+
+  #heading h1 {
+    font-size: 8.3vw;
+  }
+
+  .button .btn {
+    font-size: 6vw;
+    padding: 4vw 8vw;
+  }
+
+  .fullcard .dets p {
+    width: 90vw;
+  }
+
+  .card {
+    width: 270px;
+  }
+
+  #discover h1 {
+    font-size: 13vw;
+  }
+
+  #discovercontent > h1 {
+    font-size: 10vw;
+  }
+
+  #discovercontent {
+    height: 50vh;
+    margin-bottom: 5vw;
+  }
+
+  #page4 {
+    min-height: 220vh;
+  }
+
+  #tags {
+    width: 92vw;
+  }
+
+  #keywords {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  #keywords span {
+    font-size: 9vw;
+    padding: 5px 20px;
+  }
+
+  #tags p {
+    font-size: 4vw;
+    margin-bottom: 5vw;
+  }
+
+  #page5 {
+    height: 100vh;
+    width: 100vw;
+  }
+
+  #page5 > img {
+    right: 0;
+    top: 0%;
+    height: 100px;
+    width: 100px;
+  }
+
+  .pg5heading {
+    height: 30vh;
+  }
+
+  .pg5heading h1 {
+    font-size: 10vw;
+  }
+
+  .pg5herotext {
+    height: 50vh;
+    font-size: 25vw;
+    width: 50vw;
+  }
+
+  .paradiv {
+    height: 50vh;
+    width: 80%;
+  }
+
+  .pg5p {
+    font-size: 9vw;
+  }
+
+  .svgdiv {
+    height: 50vh;
+    gap: 8vw;
+  }
+
+  .svgdiv img {
+    height: 100px;
+    width: 80px;
+  }
+
+  .btndiv {
+    height: 20vh;
+    width: 98%;
+  }
+
+  .pg5btn {
+    padding: 4.5vw 0;
+    font-size: 6vw;
+    width: 100%;
+  }
+
+  #page6 {
+    height: 95vh;
+    padding: 0 4vw;
+  }
+
+  #review {
+    height: 15vh;
+    width: 100%;
+  }
+
+  #reviewh h1 {
+    font-size: 9vw;
+  }
+
+  .pg6card {
+    width: 280px;
+  }
+
+  .pg6card h1 {
+    font-size: 10vw;
+    width: 90%;
+  }
+
+  .pg6card p {
+    font-size: 3.5vw;
+  }
+
+  .pg6card .long {
+    font-size: 7vw;
+  }
+
+  .pg6bottom {
+    width: 90%;
+    height: 15vh;
+  }
+
+  .pg6bottom h2 {
+    font-size: 3.8vw;
+    width: 35%;
+  }
+
+  .pg6bottom .bbtn {
+    font-size: 4vw;
+    padding: 0 0;
+    width: 30%;
+    height: 7vh;
+  }
+
+  #pag7 {
+    min-height: 120vh;
+  }
+
+  .pg7left {
+    height: 60%;
+    width: 100%;
+  }
+
+  .pg7right {
+    height: 80%;
+    width: 100%;
+  }
+
+  .pg7right .pg7rtext {
+    height: 95%;
+    width: 90%;
+    gap: 10vw;
+  }
+
+  .pg7right .pg7rtext .pg7h {
+    font-size: 13vw;
+    width: 100%;
+  }
+
+  .pg7right .pg7rtext .pg7p {
+    font-size: 7vw;
+    width: 100%;
+  }
+
+  .pg7right .pg7rtext .pg7btn {
+    font-size: 6vw;
+    width: 100%;
+    padding: 4vw 2vw;
+  }
+
+  #page8 {
+    height: 200vh;
+  }
+
+  .pg8text {
+    height: 70vh;
+    width: 100%;
+    text-align: center;
+    gap: 9vw;
+  }
+
+  .pg8text .pg8latte h1 {
+    font-size: 13vw;
+  }
+
+  .pg8text > h1 {
+    font-size: 20vw;
+    width: 80%;
+  }
+
+  .pg8text p {
+    font-size: 4vw;
+  }
+
+  .pg8inner {
+    height: 110vh;
+  }
+
+  .pg8ileft {
+    height: 60%;
+  }
+
+  .pg8inner .pg8iright {
+    height: 70%;
+  }
+
+  .pg8inner .pg8iright .pg8irtext {
+    gap: 4vw;
+  }
+
+  .pg8inner .pg8iright .pg8irtext .nice h1 {
+    font-size: 14vw;
+  }
+
+  .pg8inner .pg8iright .pg8irtext > h1 {
+    font-size: 16vw;
+    width: 63.5%;
+  }
+
+  .pg8inner .pg8iright .pg8irtext p {
+    font-size: 6vw;
+    width: 70%;
+    text-align: center;
+    color: #333;
+  }
+
+  .pg8inner .pg8iright .pg8irtext .pg8irbtn {
+    font-size: 6vw;
+    padding: 5vw 19vw;
+  }
+
+  .pg9text {
+    width: 100%;
+    gap: 12vw;
+    height: 40vh;
+  }
+
+  .journal h1 {
+    font-size: 13vw;
+  }
+
+  .pg9text > h1 {
+    font-size: 10vw;
+    width: 100%;
+  }
+
+  .mobilebrk {
+    display: block;
+  }
+
+  .pg9card {
+    width: 280px;
+  }
+
+  .pg9cb h2 {
+    font-size: 5vw;
+  }
+
+  .pg9btn {
+    font-size: 5.5vw;
+    padding: 4vw 7vw;
+    width: 95%;
+  }
+
+  #page10 {
+    height: 130vh;
+    width: 100%;
+  }
+
+  .pg10imgmob {
+    height: 55vh;
+    overflow: hidden;
+    display: block;
+  }
+
+  .pg10imgmob img {
+    object-position: calc(50% - 120px) center;
+    scale: 1.2;
+  }
+
+  .pg10about {
+    height: 90vh;
+    width: 100%;
+  }
+
+  .pg10abtop {
+    height: 55%;
+    width: 100%;
+  }
+
+  .pg10abtop h1 {
+    font-size: 14vw;
+    width: 70%;
+  }
+
+  .pg10abbottom {
+    height: 30%;
+    width: 100%;
+    gap: 9vw;
+  }
+
+  .pg10abbottom p {
+    font-size: 5.9vw;
+    text-align: center;
+    width: 70%;
+    color: #ffffffe2;
+  }
+
+  .pg10btn {
+    width: 70%;
+    padding: 6vw 3vw;
+    font-size: 5vw;
+  }
+
+  #page11 {
+    min-height: 100vh;
+    width: 100%;
+    padding: 0 4vw;
+  }
+
+  .footertop {
+    height: 65vh;
+    gap: 7vw;
+  }
+
+  .footertop h2 {
+    font-size: 10vw;
+  }
+
+  .footertop p {
+    font-size: 9vw;
+  }
+
+  .footertop .textarea {
+    gap: 7vw;
+  }
+
+  .footertop .textarea .txtl {
+    width: 100%;
+    gap: 7vw;
+  }
+
+  .footertop .textarea .txtl input {
+    width: 97%;
+    height: 8vh;
+    border-radius: 10px;
+  }
+
+  .footertop .textarea .txtl input::placeholder {
+    font-size: 6vw;
+    color: #999;
+  }
+
+  .footertop .textarea .txtl button {
+    font-size: 6vw;
+    width: 100%;
+    padding: 5vw 3vw;
+  }
+
+  .footertop .textarea .txtr i {
+    font-size: 8vw;
+  }
+  .footercenter .ftctop .ftcdiv ul {
+    display: none;
+  }
+
+  .footercenter {
+    display: none;
+  }
+}
